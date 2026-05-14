@@ -1,0 +1,180 @@
+body{
+    background-color: #68c;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    font-size: 10px;
+}
+header{
+    width: 100%;
+    background-color: #248;
+    background: linear-gradient(#000c, #248);
+    padding-top: 20px;
+    color: #fff;
+}
+.nav_header{
+    width: 100%;
+    padding: 30px 0;
+}
+.ul_nav_header{
+    margin: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    font-size: 1.7em;
+}
+.a_nav{
+    color: #fff;
+    margin: 10px;
+}
+
+.img_titulo{
+    height: 300px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+}
+h1{
+    box-sizing: border-box;
+    grid-row: 2/3;
+    margin: 0;
+    min-width: fit-content;
+    font-size: 4.4em;
+    grid-column: 2/5;
+    background-color: #0005;
+    box-shadow: 0 0 14px 0 #000a;
+    padding: 20px 10px;
+    border-radius: 10px;
+}
+.img_header_boat{
+    width: auto;
+    grid-column: 3/7;
+    grid-row: 1/5;
+    background: url(imagenes/barco/barco2-removebg-preview.png);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.con_inic_p_img{
+    box-sizing: border-box;
+    padding-top: 50px;
+    padding-bottom: 20px;
+    margin: auto;
+    display: grid;
+    width: 90%;
+    grid-template-columns: 50% 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    align-items: center;
+    gap: 15px;
+}
+.p_inicio{
+    grid-column: 2/6;
+    grid-row: 1/2;
+    font-size: 1.7em;
+    color: #fff;
+    text-align: center;
+    background-color: #2486;
+    padding: 15PX;
+    border-radius: 20px;
+    border: 1px solid #fff5;
+    
+}
+.img_inic{
+    max-width: 100%;
+    grid-column: 1/2;
+    border-radius: 20px;
+    box-shadow: 0 0 10px 0 #0005;
+}   
+
+@media (width < 465px){
+    .img_inic{
+        grid-column: 1/5;
+        grid-row: 1/2;
+    }
+    .p_inicio{
+        grid-row: auto;
+        grid-column: 1/5;
+        padding: 10PX;
+    }
+}
+.cont_cards{
+    display: grid;
+    padding: 30px 10px;
+    grid-template-columns: repeat(auto-fit, 390px);
+    gap: 10px;
+    justify-content: center;
+    background: url(https://img.freepik.com/vector-premium/patron-texturas-formas-geometricas-texto-fondo-azul-blanco-formas-geometricas_293525-237.jpg);
+    
+    
+}
+.cards{
+    width: 300px;
+    background-color: #2486;
+    backdrop-filter: blur(2px);
+    margin: auto;
+    border-top-right-radius: 13px;
+    border-bottom-right-radius: 13px;
+    color: #fff;
+    border: 1px solid #fff7;
+    box-shadow: 0 0 10px 0 #0003;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto;
+    text-align: center;
+    
+}
+.card_h3{
+    grid-row: 1/2;
+    grid-column: 2/3;
+}
+.img_card{
+    max-width: 180px;
+    height: 190px;
+    grid-row: 1/3;
+}
+.h3_nosotros{
+    text-align: center;
+    color: #fff;
+    font-size: 2.8em;
+}
+.p_cards{
+    padding: 4px;
+}
+.img_cont_amor{
+    width: 100%;
+}
+.h2_amor{
+    color: #fff;
+    text-align: center;
+    font-size: 3.7em;
+}
+.t_amo_amor_cont{
+    box-sizing: border-box;
+    width: 75%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 45% 1fr;
+    align-items: center;
+    text-align: justify;
+    
+}
+.p_amor{
+    font-size: 1.3em;
+    color: #fff;
+    padding: 10px;
+}
+@media(width < 814px){
+    .t_amo_amor_cont{
+        display: flex;
+        flex-direction: column;
+        
+    }
+    .img_cont_amor{
+        width: 50%;
+        min-width: 170px;
+    }
+    
+}
+#te_amo{
+    background-color: #248a;
+}
